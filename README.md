@@ -40,3 +40,6 @@ A collection of practical Kotlin notes focused on clear explanations, real-world
 - [Coroutine Basics (`suspend`, `launch`, `async`)](./coroutines/Coroutine%20Basics.md)
 - [Dispatchers & Exception Handling](./coroutines/Dispatchers%20and%20Exception%20Handling.md)
 - [Kotlin Flow (`Flow`, `StateFlow`, `SharedFlow`)](./coroutines/Kotlin%20Flow.md)
+
+### 8. Kotlin Multiplatform & Compose Multiplatform (`kmp-multiplatform/`)
+- [Kotlin Multiplatform (KMP), KMM & Compose Multiplatform](./kmp-multiplatform/Kotlin%20Multiplatform%20and%20Compose.md)
